@@ -26,6 +26,7 @@ from sklearn.metrics import (
 
 # Load dataset
 housing = fetch_california_housing(
+    data_home="/tmp/sklearn_data",
     as_frame=True,
     download_if_missing=True
 )
