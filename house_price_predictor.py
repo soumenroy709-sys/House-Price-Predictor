@@ -7,7 +7,7 @@ Original file is located at
     https://colab.research.google.com/drive/1eOcWcWq3DzV0v8kyFOGtlCuHoukCI1ET
 """
 
-!pip install numpy pandas matplotlib seaborn scikit-learn
+
 
 import numpy as np
 import pandas as pd
