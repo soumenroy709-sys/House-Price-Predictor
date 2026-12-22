@@ -25,7 +25,10 @@ from sklearn.metrics import (
 )
 
 # Load dataset
-housing = fetch_california_housing(as_frame=True)
+housing = fetch_california_housing(
+    as_frame=True,
+    download_if_missing=True
+)
 
 # Convert into DataFrame
 df = housing.frame
