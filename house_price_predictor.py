@@ -24,16 +24,13 @@ from sklearn.metrics import (
     r2_score
 )
 
-# Load dataset
-housing = fetch_california_housing(
-    data_home="/tmp/sklearn_data",
-    as_frame=True,
-    download_if_missing=True
-)
+# Load dataset directly from CSV
+import pandas as pd
 
-# Convert into DataFrame
-df = housing.frame
+df = pd.read_csv("housing.csv")
 
+# Display first five records
+print(df.head())
 # Display first five records
 print(df.head())
 
